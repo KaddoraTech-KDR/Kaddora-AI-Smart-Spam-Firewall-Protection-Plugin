@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Kaddora AI Spam Firewall – Anti-Spam, Bot Protection & Login Security
+ * Plugin Name: Kaddora AI Smart Spam Firewall – Anti-Spam, Bot Protection & Login Security
  * Description: All-in-One AI-powered spam protection, bot detection, and login security firewall for WordPress.
  * Version:     1.0.0
  * Author:      Kaddora Tech
